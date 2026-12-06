@@ -50,3 +50,18 @@ An interactive Power BI project designed to monitor pharmaceutical inventory, id
 - Business intelligence
 - Data-driven decision-making
 
+- 
+---
+
+## Dashboard Preview
+
+### 1. Inventory Overview
+![Inventory Overview](Inventory%20Overview.png)
+
+### 2. Reorder Alert Dashboard
+![Reorder Alert](Reorder%20Alert.png)
+
+### 3. Supplier Analysis
+![Supplier Analysis](Supplier%20Analysis.png)
+
+
